@@ -176,4 +176,8 @@ body {
   touch-action: pan-x;
 }
 
-
+.btg-btn{
+    scrollbar-width: none;
+  -ms-overflow-style: none;
+  touch-action: pan-x;
+}
